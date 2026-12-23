@@ -2,12 +2,12 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
     modalContainer: {
-        top: 145,
+        top: 95,
         backgroundColor: '#0000004D',
         paddingTop: 30,
         paddingHorizontal: 30,
         borderTopLeftRadius: 30,
-        borderTopRightRadius: 30,
+        borderTopRightRadius: 30
     },
     infoContainer: {
         width: '100%',
@@ -58,7 +58,7 @@ const styles = StyleSheet.create({
         gap: 36,
     },
     articleTitle: {
-        width: "85%",
+        // width: "85%",
         fontSize: 16,
         fontWeight: 700,
         color: '#ffffff',
@@ -108,6 +108,67 @@ const styles = StyleSheet.create({
       alignItems: 'center',
       gap: 15,
     },
+    modalGradient: { 
+        position: 'absolute', 
+        left: 0, 
+        right: 0, 
+        top: 95, 
+        height: "100%", 
+        borderRadius: 30 
+    },
+    topSection: {
+        paddingTop: 10,
+        paddingHorizontal: 20,
+        alignItems: 'center',
+        paddingBottom: 30,
+    },
+    profileHeader: {
+        alignItems: 'center',
+        marginTop: 20,
+    },
+    profileImage: {
+        width: 80,
+        height: 80,
+        borderRadius: 60,
+        marginBottom: 20,
+    },
+    nameText: {
+        color: '#ffffff',
+        fontSize: 28,
+        fontWeight: 'bold',
+        marginBottom: 8,
+    },
+    joinText: {
+        color: '#7b7b8b',
+        fontSize: 18,
+        fontWeight: '600',
+    },
+    bottomSection: {
+        flex: 1,
+        backgroundColor: '#0000004D',
+        borderTopLeftRadius: 30,
+        borderTopRightRadius: 30,
+        paddingHorizontal: 15,
+        paddingTop: 20,
+        width: "100%"
+    },
+    listHeaderContainer: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        paddingHorizontal: 20,
+        marginBottom: 20,
+    },
+    listHeaderTitle: {
+        color: '#FFFFFF80',
+        fontSize: 22,
+        fontWeight: 'bold',
+    },
+    articlesList: {
+        alignItems: 'center',
+        gap: 15,
+        paddingBottom: 20,
+    }
 });
 
 export { styles };
